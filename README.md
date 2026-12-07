@@ -1,3 +1,5 @@
+**Español** · [English](README.en.md) · [简体中文](README.zh-Hans.md)
+
 <h1 align="center">Cóndor SGA</h1>
 
 <p align="center">Sistema académico distribuido con Django y PostgreSQL para gestión de facultades, inscripciones, notas, matrículas y homologaciones.</p>
